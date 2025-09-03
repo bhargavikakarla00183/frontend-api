@@ -17,3 +17,4 @@ function fetchAndRenderProducts() {
  
  
 fetchAndRenderProducts();
+
